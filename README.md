@@ -2,7 +2,9 @@
 
 > **A Digital Capacity Building, Competency Mapping & Intelligent Learning Management Platform**  
 > Developed for the **Smart India Hackathon (SIH)**  
-> Full-Stack Monorepo Documentation bridging [cap-conn-frontend](https://github.com/subhrajyoti5/cap-conn-frontend) and [cap-conn-backend](https://github.com/subhrajyoti5/cap-conn-backend).
+> **This reppo is the final combined fronend and backend which we made:**
+>
+> ***OG REPPO*** :&#x20;[cap-conn-frontend](https://github.com/subhrajyoti5/cap-conn-frontend) and [cap-conn-backend](https://github.com/subhrajyoti5/cap-conn-backend).
 
 ---
 
